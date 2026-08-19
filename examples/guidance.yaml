@@ -1,0 +1,41 @@
+program:
+  name: "Example Training Program"
+  targetDurationMinutes: 45
+  recommendedSlideCount:
+    min: 18
+    ideal: 24
+    max: 30
+
+timing:
+  minutesPerContentSlide: 2
+  minutesPerSectionDivider: 0.5
+  minutesPerExerciseSlide: 5
+
+style:
+  titleFontMinPt: 28
+  bodyFontMinPt: 14
+  captionFontMinPt: 10
+  preferredFonts:
+    - Aptos
+    - Calibri
+    - Segoe UI
+  allowedColors:
+    - "000000"
+    - "FFFFFF"
+    - "1F4E79"
+    - "0078D4"
+    - "505050"
+
+accessibility:
+  minimumContrastRatio: 4.5
+  requireAltTextForImages: true
+  maxWordsPerSlide: 90
+  maxBulletsPerSlide: 6
+
+content:
+  requiredTopics:
+    - "learning objectives"
+    - "agenda"
+    - "summary"
+    - "resources"
+

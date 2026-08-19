@@ -1,0 +1,20 @@
+{
+  "name": "deck-studio-skill",
+  "version": "0.1.0",
+  "description": "A repeatable Scout skill and local CLI for assessing training decks against template, timing, accessibility, and content guidance.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "deck-studio": "src/cli.js"
+  },
+  "scripts": {
+    "analyze": "node src/cli.js analyze",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.0",
+    "commander": "^12.1.0",
+    "fast-xml-parser": "^5.10.1",
+    "yaml": "^2.8.1"
+  }
+}

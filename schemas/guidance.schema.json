@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Deck Studio Guidance",
+  "type": "object",
+  "properties": {
+    "program": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "targetDurationMinutes": { "type": "number" },
+        "recommendedSlideCount": {
+          "type": "object",
+          "properties": {
+            "min": { "type": "number" },
+            "ideal": { "type": "number" },
+            "max": { "type": "number" }
+          }
+        }
+      }
+    },
+    "timing": {
+      "type": "object",
+      "properties": {
+        "minutesPerContentSlide": { "type": "number" },
+        "minutesPerSectionDivider": { "type": "number" },
+        "minutesPerExerciseSlide": { "type": "number" }
+      }
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "titleFontMinPt": { "type": "number" },
+        "bodyFontMinPt": { "type": "number" },
+        "captionFontMinPt": { "type": "number" },
+        "preferredFonts": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "allowedColors": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[0-9A-Fa-f]{6}$" }
+        }
+      }
+    },
+    "accessibility": {
+      "type": "object",
+      "properties": {
+        "minimumContrastRatio": { "type": "number" },
+        "requireAltTextForImages": { "type": "boolean" },
+        "maxWordsPerSlide": { "type": "number" },
+        "maxBulletsPerSlide": { "type": "number" }
+      }
+    },
+    "content": {
+      "type": "object",
+      "properties": {
+        "requiredTopics": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}
+
